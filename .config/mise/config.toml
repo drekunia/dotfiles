@@ -11,7 +11,7 @@ ruby = "3.4"
 rust = "stable"
 tree-sitter = "latest"
 "pypi:sherlock-project" = "latest"
-uv = "latest"
+"aqua:astral-sh/uv" = "latest"
 
 [env]
 GOPATH = "{{env.HOME}}/.go"
