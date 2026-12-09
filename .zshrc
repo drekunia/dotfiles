@@ -170,7 +170,7 @@ fi
 
 # - eza
 if command -v eza >/dev/null 2>&1; then
-  alias ls='eza --color=always --group-directories-first --icons'
+  alias ls='eza --color=always --group-directories-first --icons -I "node_modules|.git"'
   alias ll='ls -la --octal-permissions'
   alias l='ls -bGF --header --git'
   alias llm='ls -lbGd --header --git --sort=modified'
@@ -179,7 +179,8 @@ if command -v eza >/dev/null 2>&1; then
   alias lS='ls -1'
   alias lt='ls --tree --level=3'
   alias ltag='ls --tree --all --git-ignore'
-  alias l.="eza -a | grep -E '^\.'"
+  alias l.="eza -da .*"
+  alias lsa='eza -la --color=always --group-directories-first --icons'
 else
   alias ls='ls --color=tty'
   alias ll='ls -lh'
