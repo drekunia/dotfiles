@@ -103,12 +103,16 @@
     "use_smartcase_find": true,
     "toggle_relative_line_numbers": true
   },
-  "which_key.enabled": true,
+  "which_key": {
+    "enabled": true
+  },
 
   "autosave": "on_focus_change",
   "format_on_save": "modifications",
   "use_smartcase_search": true,
-  "search.center_on_match": true,
+  "search": {
+    "center_on_match": true
+  },
   "soft_wrap": "editor_width",
   "vertical_scroll_margin": 8.0,
   "horizontal_scroll_margin": 8.0,
@@ -120,7 +124,11 @@
     "show_background": true,
     "enabled": true
   },
-  "diagnostics.inline.enabled": true,
+  "diagnostics": {
+    "inline": {
+      "enabled": true
+    }
+  },
   "close_panel_on_toggle": true,
   "close_on_file_delete": true,
   "reveal_if_open": true,
@@ -130,7 +138,9 @@
     "file_icons": true,
     "git_status": true
   },
-  "title_bar.show_branch_status_icon": true,
+  "title_bar": {
+    "show_branch_status_icon": true
+  },
   "status_bar": {
     "show_active_file": true,
     "line_endings_button": true
@@ -171,7 +181,6 @@
   },
 
   "languages": {
-    // Web & config (2 spaces)
     "JavaScript": { "tab_size": 2 },
     "TypeScript": { "tab_size": 2 },
     "TSX": { "tab_size": 2 },
@@ -188,14 +197,11 @@
     "Astro": { "tab_size": 2 },
     "Svelte": { "tab_size": 2 },
     "Vue": { "tab_size": 2 },
-
-    // Scripting & backend (2 spaces)
     "Elixir": { "tab_size": 2 },
     "Ruby": { "tab_size": 2 },
     "Shell Script": { "tab_size": 2 },
     "Terraform": { "tab_size": 2 },
 
-    // Hard tabs required/conventional
     "Makefile": {
       "hard_tabs": true,
       "show_whitespaces": "all"
