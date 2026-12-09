@@ -314,14 +314,6 @@ if [[ -n "${WSL_DISTRO_NAME:-}" ]]; then
   }
 fi
 
-# - Google Antigravity on WSL
-if command -v antigravity >/dev/null 2>&1 && ! command -v agy >/dev/null 2>&1; then
-  # alias agy=antigravity
-  agy() {
-    antigravity --remote wsl+Ubuntu "$(realpath "$1")"
-  }
-fi
-
 if [[ -n "${WSL_DISTRO_NAME:-}" ]]; then
   agyw() {
     local dir winpath
