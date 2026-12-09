@@ -18,13 +18,9 @@
       "effort": "medium",
       "enable_thinking": true,
       "provider": "openai-subscribed",
-      "model": "gpt-6.1-sol"
+      "model": "gpt-6-luna"
     },
     // "inline_assistant_model": {
-    //   "provider": "ollama",
-    //   "model": "qwen2.5-coder:3b"
-    // },
-    // "commit_message_model": {
     //   "provider": "ollama",
     //   "model": "qwen2.5-coder:3b"
     // },

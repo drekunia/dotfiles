@@ -1,16 +1,9 @@
-// Zed keymap
-//
-// For information on binding keys, see the Zed
-// documentation: https://zed.dev/docs/key-bindings
-//
-// To see the default key bindings run `zed: open default keymap`
-// from the command palette.
 [
   {
     "context": "Workspace",
     "bindings": {
-      "alt-q": "terminal_panel::Toggle",
-    },
+      "alt-q": "terminal_panel::Toggle"
+    }
   },
   {
     "context": "ProjectPanel && not_editing",
@@ -28,8 +21,8 @@
       "s": "project_panel::OpenSplitVertical",
       "S": "project_panel::OpenSplitHorizontal",
       "t": "project_panel::Open",
-      "H": "project_panel::ToggleHideGitIgnore",
-    },
+      "H": "project_panel::ToggleHideGitIgnore"
+    }
   },
   {
     "context": "EmptyPane || SharedScreen || ProjectPanel && not_editing || Editor && vim_mode == normal && !VimWaiting && !menu",
@@ -48,14 +41,14 @@
 
       "space f t": "terminal_panel::Toggle",
       "space l": "zed::Extensions",
-      "space L": "zed::Extensions",
-    },
+      "space L": "zed::Extensions"
+    }
   },
   {
     "context": "EmptyPane || SharedScreen || Editor && vim_mode == normal && !VimWaiting && !menu",
     "bindings": {
-      "space f n": "workspace::NewFile",
-    },
+      "space f n": "workspace::NewFile"
+    }
   },
   {
     "context": "Editor && vim_mode == normal && !VimWaiting && !menu",
@@ -79,15 +72,15 @@
       "H": "pane::ActivatePreviousItem",
       "L": "pane::ActivateNextItem",
       "space b b": "pane::AlternateFile",
-      "space b d": "pane::CloseActiveItem",
-    },
+      "space b d": "pane::CloseActiveItem"
+    }
   },
   {
     "context": "Editor && (vim_mode == normal || vim_mode == visual || vim_mode == insert) && !VimWaiting && !menu",
     "bindings": {
       "alt-j": "editor::MoveLineDown",
-      "alt-k": "editor::MoveLineUp",
-    },
+      "alt-k": "editor::MoveLineUp"
+    }
   },
   {
     "context": "Editor && (vim_mode == normal || vim_mode == visual) && !VimWaiting && !menu",
@@ -102,8 +95,8 @@
       "s": ["workspace::SendKeystrokes", "\" _ s"],
       "S": ["workspace::SendKeystrokes", "\" _ S"],
       "x": ["workspace::SendKeystrokes", "\" _ x"],
-      "X": ["workspace::SendKeystrokes", "\" _ X"],
-    },
+      "X": ["workspace::SendKeystrokes", "\" _ X"]
+    }
   },
   {
     "context": "Editor && vim_mode == visual && !VimWaiting && !menu",
@@ -111,14 +104,14 @@
       "p": ["workspace::SendKeystrokes", "\" _ d P"],
 
       "<": "editor::Outdent",
-      ">": "editor::Indent",
-    },
+      ">": "editor::Indent"
+    }
   },
   {
     "context": "Editor && vim_mode == insert && !VimWaiting && !menu",
     "bindings": {
       "j k": "vim::NormalBefore",
-      "k j": "vim::NormalBefore",
-    },
-  },
+      "k j": "vim::NormalBefore"
+    }
+  }
 ]
