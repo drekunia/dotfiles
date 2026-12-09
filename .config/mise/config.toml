@@ -12,6 +12,7 @@ rust = "stable"
 tree-sitter = "latest"
 "pypi:sherlock-project" = "latest"
 "aqua:astral-sh/uv" = "latest"
+sqlite = "latest"
 
 [env]
 GOPATH = "{{env.HOME}}/.go"
